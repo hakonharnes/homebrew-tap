@@ -1,9 +1,9 @@
 class Glint < Formula
   desc "Lightweight window borders for macOS, inspired by Hyprland"
   homepage "https://github.com/hakonharnes/homebrew-tap"
-  url "https://github.com/hakonharnes/homebrew-tap/releases/download/glint-v0.4.2/glint-0.4.2-macos.tar.gz"
-  sha256 "d6ad3412c69f43490a1a98353577a96eb94f419d73c1d8ee935425bd5b5003b3"
-  version "0.4.2"
+  url "https://github.com/hakonharnes/homebrew-tap/releases/download/glint-v0.4.3/glint-0.4.3-macos.tar.gz"
+  sha256 "ee69051383cf320c62ee68a626029618046b3fadcec4f956cff486f42ea2e25b"
+  version "0.4.3"
 
   depends_on macos: :sonoma
 
